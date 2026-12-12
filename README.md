@@ -13,8 +13,8 @@ LG200 / LoongGPU 的 Mesa 图形栈，打包为 **ULoong**（`resolute` / `loong
 
 | 包 | 架构 | 说明 |
 |---|---|---|
-| `mesa-loonggpu_26.3.0~devel-1_loong64.deb` | loong64 | 运行时：Vulkan 1.3 ICD + Gallium loong DRI + EGL/GLX/GBM |
-| `mesa-loonggpu-dev_26.3.0~devel-1_loong64.deb` | loong64 | 开发：EGL/GBM/DRI 头文件与 pkgconfig |
+| `mesa-loonggpu_26.3.0.devel-1_loong64.deb` | loong64 | 运行时：Vulkan 1.3 ICD + Gallium loong DRI + EGL/GLX/GBM |
+| `mesa-loonggpu-dev_26.3.0.devel-1_loong64.deb` | loong64 | 开发：EGL/GBM/DRI 头文件与 pkgconfig |
 
 运行时包含的关键文件：
 
@@ -51,8 +51,8 @@ lsmod | grep loonggpu
 ### 2.2 下载与校验
 
 ```bash
-wget https://github.com/tsuibin/mesa-loonggpu-uloong/releases/download/v26.3.0-devel-1/mesa-loonggpu_26.3.0~devel-1_loong64.deb
-wget https://github.com/tsuibin/mesa-loonggpu-uloong/releases/download/v26.3.0-devel-1/mesa-loonggpu-dev_26.3.0~devel-1_loong64.deb
+wget https://github.com/tsuibin/mesa-loonggpu-uloong/releases/download/v26.3.0-devel-1/mesa-loonggpu_26.3.0.devel-1_loong64.deb
+wget https://github.com/tsuibin/mesa-loonggpu-uloong/releases/download/v26.3.0-devel-1/mesa-loonggpu-dev_26.3.0.devel-1_loong64.deb
 wget https://raw.githubusercontent.com/tsuibin/mesa-loonggpu-uloong/main/SHA256SUMS.std
 sha256sum -c SHA256SUMS.std
 ```
@@ -62,20 +62,20 @@ sha256sum -c SHA256SUMS.std
 ### 2.3 安装
 
 ```bash
-sudo apt install ./mesa-loonggpu_26.3.0~devel-1_loong64.deb
+sudo apt install ./mesa-loonggpu_26.3.0.devel-1_loong64.deb
 ```
 
 `apt install ./<file>` 会自动从 ULoong 源补齐 `Depends`。若已手工 `dpkg -i` 且报依赖缺失：
 
 ```bash
-sudo dpkg -i mesa-loonggpu_26.3.0~devel-1_loong64.deb
+sudo dpkg -i mesa-loonggpu_26.3.0.devel-1_loong64.deb
 sudo apt -f install
 ```
 
 开发包按需安装：
 
 ```bash
-sudo apt install ./mesa-loonggpu-dev_26.3.0~devel-1_loong64.deb
+sudo apt install ./mesa-loonggpu-dev_26.3.0.devel-1_loong64.deb
 ```
 
 ### 2.4 验证
